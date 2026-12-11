@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <title>GlossyFi | Login</title>
+  <link rel="stylesheet" href="login.css">
+  <link rel="shortcut icon" href="assets/images/Logo-Banner/favicon.png" type="image/x-icon">
+</head>
+
+<body>
+
+  
+  <div class="login-box">
+    <!-- Replace logo URL below with your own -->
+    <img src="assets/images/Logo-Banner/logo-black.png" alt="Logo" class="logo">
+    <h2 style="color: black;">Login</h2>
+    <form onsubmit="return validation()">
+      <input type="text" id="username" name="username" placeholder="Username">
+      <span id="nameerror" style="color: red;"></span>
+      <input type="password" id="password" name="password" placeholder="Password">
+      <span id="passworderror" style="color: red;"></span>
+      <input type="submit" value="Login">
+      <br>
+      <br>
+      didn't have an account? <a href="signup.html">Sign up</a>
+    </form>
+  </div>
+  <!-- <div><img class="bgimg" src="https://melano.in/assets/products.C8j9kkdy.webp" alt=""></div> -->
+   <script src="login.js"></script>
+</body>
+
+</html>
